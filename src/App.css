@@ -1,0 +1,384 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #6a4f50;
+  background: #fff8f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, #fce1e5 0, transparent 35%),
+    radial-gradient(circle at bottom right, #f9e8d7 0, transparent 35%),
+    #fff8f5;
+}
+
+button,
+a {
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+.invitation {
+  width: min(100%, 520px);
+  margin: 0 auto;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 0 45px rgba(109, 77, 79, 0.12);
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(255, 248, 245, 0.76), rgba(255, 248, 245, 0.94)),
+    radial-gradient(circle at 25% 20%, #f5cfd6 0 4%, transparent 5%),
+    radial-gradient(circle at 75% 30%, #efd9c4 0 5%, transparent 6%);
+}
+
+.hero__label {
+  padding: 8px 18px;
+  border: 1px solid #d7aeb3;
+  border-radius: 999px;
+  color: #a66f78;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hero__small {
+  margin: 32px 0 6px;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(4rem, 18vw, 7rem);
+  line-height: 1;
+  color: #b97985;
+}
+
+.hero__parents {
+  margin-top: 24px;
+  font-size: 1rem;
+}
+
+.hero__decoration {
+  margin-top: 40px;
+  font-size: 1.7rem;
+  letter-spacing: 5px;
+}
+
+.message-section,
+.details-section,
+.dress-code-section,
+.gift-section,
+.confirmation-section {
+  padding: 64px 24px;
+  text-align: center;
+}
+
+.message-section {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.message-section strong {
+  display: block;
+  margin-top: 18px;
+  color: #a66f78;
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+}
+
+.details-section {
+  background: #fff2ef;
+}
+
+.detail-card {
+  padding: 24px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid #f0d8d6;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(110, 75, 77, 0.07);
+}
+
+.detail-card svg {
+  color: #b97985;
+  flex-shrink: 0;
+}
+
+.detail-card span {
+  color: #b58d91;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.detail-card h2 {
+  margin: 4px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 1.3rem;
+}
+
+.detail-card p {
+  margin: 0;
+  color: #947879;
+}
+
+.primary-button,
+.whatsapp-button {
+  min-height: 52px;
+  padding: 14px 22px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.primary-button {
+  margin-top: 18px;
+  color: #ffffff;
+  background: #b97985;
+  box-shadow: 0 10px 24px rgba(185, 121, 133, 0.3);
+}
+
+.primary-button:hover,
+.whatsapp-button:hover {
+  transform: translateY(-2px);
+}
+
+.dress-code-section {
+  background: #fffaf7;
+}
+
+.section-icon {
+  font-size: 2.2rem;
+}
+
+.dress-code-section h2,
+.gift-section h2,
+.confirmation-section h2 {
+  margin: 14px 0 10px;
+  font-family: "Playfair Display", serif;
+  color: #a66f78;
+  font-size: 2rem;
+}
+
+.gift-section svg,
+.confirmation-section svg {
+  color: #b97985;
+}
+
+.gift-section p,
+.confirmation-section p,
+.dress-code-section p {
+  max-width: 380px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+.confirmation-section {
+  background: #fce9e8;
+}
+
+.whatsapp-button {
+  margin-top: 28px;
+  color: #ffffff;
+  background: #547d68;
+  box-shadow: 0 10px 24px rgba(84, 125, 104, 0.26);
+}
+
+footer {
+  padding: 42px 24px;
+  text-align: center;
+  color: #ffffff;
+  background: #936b70;
+}
+
+footer p {
+  margin: 0 0 8px;
+}
+
+footer span {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+}
+
+@media (min-width: 700px) {
+  body {
+    padding: 32px 0;
+  }
+
+  .invitation {
+    border-radius: 34px;
+  }
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__name-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__sparkle {
+  position: absolute;
+  color: #d7a3ad;
+}
+
+.hero__sparkle--left {
+  left: -35px;
+  top: 5px;
+}
+
+.hero__sparkle--right {
+  right: -35px;
+  bottom: 4px;
+}
+
+.hero__decoration {
+  width: 78px;
+  height: 78px;
+  margin-top: 34px;
+  display: grid;
+  place-items: center;
+  color: #b97985;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(185, 121, 133, 0.2);
+  border-radius: 50%;
+  box-shadow: 0 12px 28px rgba(185, 121, 133, 0.16);
+}
+
+.floating-decoration {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.72;
+  font-size: 2rem;
+}
+
+.floating-decoration--one {
+  top: 12%;
+  left: 8%;
+}
+
+.floating-decoration--two {
+  top: 21%;
+  right: 10%;
+}
+
+.floating-decoration--three {
+  right: 9%;
+  bottom: 16%;
+}
+
+.hero > *:not(.floating-decoration) {
+  position: relative;
+  z-index: 1;
+}
+
+.scroll-indicator {
+  margin-top: 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: #ad858a;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.scroll-indicator__line {
+  width: 1px;
+  height: 42px;
+  background: linear-gradient(
+    to bottom,
+    #b97985,
+    rgba(185, 121, 133, 0)
+  );
+}
+
+.message-section__icon,
+.gift-section__icon {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  color: #b97985;
+  background: #fff1f1;
+  border-radius: 50%;
+  box-shadow: 0 12px 28px rgba(185, 121, 133, 0.14);
+}
+
+.section-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.section-heading span {
+  color: #b58d91;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-heading h2 {
+  margin: 7px 0 0;
+  font-family: "Playfair Display", serif;
+  color: #a66f78;
+  font-size: 2rem;
+}
+
+.detail-card__icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #b97985;
+  background: #fff2f3;
+  border-radius: 18px;
+}
+
+footer svg {
+  margin-bottom: 12px;
+}
